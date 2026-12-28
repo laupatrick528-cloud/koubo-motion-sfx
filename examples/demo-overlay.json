@@ -1,0 +1,78 @@
+{
+ "cards": [
+  {
+   "end": 10.5,
+   "id": "card-1",
+   "kind": "chapter-bar",
+   "params": {
+    "accent": "blue",
+    "chapters": "开场 0|演示 3.1|效果 6.4",
+    "showProgress": true
+   },
+   "start": 0
+  },
+  {
+   "end": 10.5,
+   "id": "card-2",
+   "kind": "caption-track",
+   "params": {
+    "accent": "blue",
+    "lines": "0.7|3.1|大家好，我是 *Muse*|Hello, I am Muse\n3.1|6.4|刚装好的 *动效* 和 *音效*，演示一下|Fresh motion and sound, a quick demo\n6.4|9.0|配上 *口播*，到底是什么效果|With voiceover, how does it feel",
+    "showEn": true
+   },
+   "start": 0
+  },
+  {
+   "end": 3.0,
+   "id": "card-3",
+   "kind": "blur-text",
+   "params": {
+    "accent": "blue",
+    "position": "center",
+    "staggerMs": 700,
+    "text": "大家好|我是 *Muse*"
+   },
+   "start": 0.3
+  },
+  {
+   "end": 6.4,
+   "id": "card-4",
+   "kind": "pin-board",
+   "params": {
+    "accent": "blue",
+    "items": "动效卡 Overlay Studio|音效 CC0 真实录音|口播 AI 生成声音",
+    "position": "left",
+    "stepMs": 1050,
+    "subtitle": "DEMO · 2026-12-28",
+    "title": "今天演示三样"
+   },
+   "seg": "demo-points",
+   "start": 3.1
+  },
+  {
+   "end": 9.2,
+   "id": "card-5",
+   "kind": "punch-pill",
+   "params": {
+    "accent": "blue",
+    "position": "bottom",
+    "text": "配上口播，到底是什么效果？"
+   },
+   "start": 6.6
+  },
+  {
+   "end": 10.5,
+   "id": "card-6",
+   "kind": "type-shift",
+   "params": {
+    "accent": "blue",
+    "lines": "*演示完毕|— 动效 + 音效 + 口播 —",
+    "position": "center",
+    "shiftAtMs": 500
+   },
+   "start": 9.2
+  }
+ ],
+ "theme": "dark",
+ "version": 1
+}
